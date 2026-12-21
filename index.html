@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0a0d0f">
+<title>Alessandro Peys | Cybersécurité, systèmes et réseaux</title>
+<meta name="description" content="Portfolio d'Alessandro Peys, étudiant en Master Cybersécurité. Systèmes, réseaux, administration et projets de sécurité.">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<div class="progress"><span id="progressBar"></span></div>
+<div class="section-marker" aria-hidden="true"><span id="sectionCurrent">01</span><i></i><span>08</span></div>
+<header class="site-header">
+<a class="brand" href="#accueil" aria-label="Accueil">AP<span>.</span></a>
+<nav id="mainNav" aria-label="Navigation principale">
+<a href="#parcours" data-section="parcours">Parcours</a>
+<a href="#experiences" data-section="experiences">Expériences</a>
+<a href="#competences" data-section="competences">Compétences</a>
+<a href="#projets" data-section="projets">Projets</a>
+<a href="#lab" data-section="lab">Lab</a>
+<a href="#certifications" data-section="certifications">Certifs</a>
+<a href="#profil" data-section="profil">Profil</a>
+<a href="#contact" data-section="contact">Contact</a>
+<a class="nav-github" href="https://github.com/bonberoww" target="_blank" rel="noopener">GitHub ↗</a>
+</nav>
+<button class="menu-button" id="menuButton" aria-label="Ouvrir le menu">Menu</button>
+</header>
+
+<div class="sound-control">
+<button id="soundToggle" type="button" aria-pressed="false" aria-label="Activer la bande son">
+<span class="sound-icon">◖</span><span class="sound-label">SON</span><span class="sound-bars" aria-hidden="true"><i></i><i></i><i></i></span>
+</button>
+<audio id="ambientAudio" src="assets/audio/ambient-loop.wav" loop preload="metadata"></audio>
+</div>
+
+<main>
+<section id="accueil" class="hero container reveal" data-index="01">
+<div class="hero-copy">
+<p class="kicker"><span class="pulse"></span> PORTFOLIO / ALESSANDRO PEYS</p>
+<h1>Alessandro<br><em>Peys</em></h1>
+<p class="intro">Étudiant en Master 2 Cybersécurité à Sup de Vinci, en alternance comme technicien IT aux PEP 19. <strong>Je cherche un CDI ou un CDD en cybersécurité à partir de septembre 2027.</strong></p>
+<div class="actions"><a class="button primary" href="#projets">Explorer mes projets</a><a class="button" href="assets/Alessandro_Peys_CV.pdf" target="_blank" rel="noopener">Mon CV ↓</a><a class="button" href="https://github.com/bonberoww" target="_blank" rel="noopener">GitHub ↗</a></div>
+</div>
+<div class="hero-console" aria-label="Résumé du profil">
+<div class="console-top"><span>profile.sh</span><span>online</span></div>
+<div class="console-line"><b>$</b> whoami</div>
+<div class="console-output">alessandro.peys</div>
+<div class="console-line"><b>$</b> focus</div>
+<div class="console-output">cybersecurity / infrastructure</div>
+<div class="console-line"><b>$</b> now</div>
+<div class="console-output">master_2 · alternance</div>
+<div class="console-line"><b>$</b> stack</div>
+<div class="console-output">linux · docker · pfsense · ad · python</div>
+<div class="console-line"><b>$</b> lang</div>
+<div class="console-output">fr · it · es (C1) · en (B2)</div>
+<div class="console-bottom"><span>France</span><span class="console-live">● dispo sept. 2027</span></div>
+</div>
+<div class="hero-scroll">SCROLL <span>↓</span></div>
+</section>
+
+<section id="parcours" class="section container reveal" data-index="01">
+<div class="section-head"><span>01</span><div><p class="kicker">PARCOURS</p><h2>Formation et alternance</h2></div></div>
+<div class="split-copy"><p>Bachelor Administration des systèmes d'information à Sup de Vinci (2022-2025), puis Master Cybersécurité (2025-2027). Je suis en alternance aux PEP 19 depuis avril 2024.</p><p>À côté des cours, je fais quelques projets perso pour pratiquer la sécurité : un SIEM avec ELK et des scripts Python.</p></div>
+<div class="path"><div><span>2022 → 2025</span><strong>Bachelor ASI</strong></div><i></i><div><span>2024 → aujourd'hui</span><strong>Alternance aux PEP 19</strong></div><i></i><div><span>2025 → 2027</span><strong>Master Cybersécurité</strong></div></div>
+<div class="stats">
+<div><strong>3</strong><span>Entreprises (alternance et stages)</span></div>
+<div><strong>2</strong><span>Projets perso sur GitHub</span></div>
+<div><strong>7</strong><span>Projets réalisés</span></div>
+<div><strong>3</strong><span>Certifications</span></div>
+</div>
+</section>
+
+<section id="experiences" class="section container reveal" data-index="02">
+<div class="section-head"><span>02</span><div><p class="kicker">EXPÉRIENCES</p><h2>Alternance et stages</h2></div></div>
+<div class="experience-layout">
+<div class="experience-list" role="tablist" aria-label="Expériences">
+<button class="experience-tab active" data-experience="pep" role="tab"><span>01</span><strong>LES PEP 19</strong><small>Technicien IT · Alternance</small></button>
+<button class="experience-tab" data-experience="solocal" role="tab"><span>02</span><strong>SOLOCAL</strong><small>Technicien IT · Stage</small></button>
+<button class="experience-tab" data-experience="irisit" role="tab"><span>03</span><strong>IRISIT</strong><small>Technicien IT · Stage</small></button>
+<button class="experience-tab" data-experience="sdv" role="tab"><span>04</span><strong>SUP DE VINCI</strong><small>Projets école</small></button>
+</div>
+<div class="experience-panel">
+<article class="experience-content active" data-panel="pep"><div class="panel-meta">04.2024 → aujourd'hui · Alternance (Bachelor puis Master)</div><h3>LES PEP 19</h3><p>Alternance longue durée : support utilisateurs, administration, gestion des tickets et du parc. J'ai aussi travaillé sur Microsoft 365, Active Directory, le réseau et la supervision.</p>
+<ul>
+<li>Support IT au quotidien, dépannage et assistance aux utilisateurs</li>
+<li>Gestion d'inventaire et tickets GLPI</li>
+<li>Administration des firewalls, du VPN d'entreprise et d'un serveur on-premises</li>
+<li>Migrations Joomla → SharePoint Online et BlueMind → Exchange Online, déploiement Docker via GPO</li>
+<li class="highlight">Projet principal : programme de sensibilisation cyber</li>
+<li>Création de supports de sensibilisation (mots de passe, ingénierie sociale, bonnes pratiques)</li>
+<li>Campagnes de phishing simulées et suivi des résultats</li>
+</ul>
+<div class="tags"><span>GLPI</span><span>AD</span><span>M365</span><span>VPN</span><span>Zabbix</span><span>Phishing sim</span><span>Sensibilisation</span></div></article>
+<article class="experience-content" data-panel="solocal"><div class="panel-meta">10.2024 → 02.2025 · Stage</div><h3>SOLOCAL</h3><p>Stage en tant que technicien IT, autour du support et de la gestion du parc informatique dans un environnement professionnel.</p>
+<ul>
+<li>Gestion du parc via Microsoft Intune</li>
+<li>Inventaire GLPI et suivi des tickets Jira</li>
+<li>Création d'un intranet pour les techniciens IT</li>
+</ul>
+<div class="tags"><span>Intune</span><span>GLPI</span><span>Jira</span><span>Intranet</span></div></article>
+<article class="experience-content" data-panel="irisit"><div class="panel-meta">02.2024 → 07.2024 · Stage</div><h3>IRISIT</h3><p>Première expérience professionnelle autour du support, du dépannage et de l'infrastructure.</p>
+<ul>
+<li>Migration d'un serveur web de ticketing</li>
+<li>Tests et validation des fonctionnalités après migration</li>
+</ul>
+<div class="tags"><span>Migration</span><span>Serveur web</span><span>Support</span></div></article>
+<article class="experience-content" data-panel="sdv"><div class="panel-meta">2022 → 2027 · Bachelor puis Master</div><h3>SUP DE VINCI</h3><p>Projets réalisés pendant la formation.</p>
+<ul>
+<li>Mise en place d'une infrastructure multi-VM avec DHCP, Zabbix et GPO</li>
+<li class="highlight">M1 : Pentest Toolbox, plateforme d'automatisation de pentest. Chef de projet, en charge du volet cyber et réseau</li>
+<li>API FastAPI, workers Celery, intégration Nmap, ZAP, sqlmap, Hydra, Metasploit, OpenVAS</li>
+<li>Findings classés par sévérité et rapports PDF générés automatiquement</li>
+</ul>
+<div class="tags"><span>Pentest</span><span>FastAPI</span><span>Celery</span><span>Zabbix</span><span>GPO / VM</span></div></article>
+</div>
+</div>
+</section>
+
+<section id="competences" class="section container reveal" data-index="03">
+<div class="section-head"><span>03</span><div><p class="kicker">COMPÉTENCES</p><h2>Outils et technologies</h2></div></div>
+<div class="skill-filter" role="tablist"><button class="filter active" data-filter="all">Tout</button><button class="filter" data-filter="system">Systèmes</button><button class="filter" data-filter="network">Réseaux</button><button class="filter" data-filter="security">Sécurité</button><button class="filter" data-filter="cloud">Cloud</button><button class="filter" data-filter="dev">Dev</button></div>
+<div class="skills">
+<article data-category="system"><div class="skill-no">01</div><h3>Systèmes</h3><p>Administration Linux et Windows Server, Active Directory, GPO et virtualisation.</p><div class="tags"><span>Linux</span><span>Windows Server</span><span>AD</span><span>GPO</span><span>VMware / Hyper-V</span><span>Proxmox</span></div></article>
+<article data-category="network"><div class="skill-no">02</div><h3>Réseaux</h3><p>Adressage, VLAN, routage, NAT, VPN, firewalls et supervision.</p><div class="tags"><span>TCP/IP</span><span>DNS / DHCP</span><span>VLAN</span><span>VPN SSL / IPsec</span><span>pfSense / OPNsense</span><span>Pare-feu d'entreprise</span><span>Zabbix</span></div></article>
+<article data-category="security"><div class="skill-no">03</div><h3>Sécurité</h3><p>Labs, reconnaissance, pentest / CTF, analyse de logs, AD et détection.</p><div class="tags"><span>SIEM / ELK</span><span>MITRE ATT&amp;CK</span><span>Nmap</span><span>OWASP ZAP</span><span>sqlmap</span><span>Metasploit</span><span>BloodHound</span><span>Wireshark</span></div></article>
+<article data-category="dev"><div class="skill-no">04</div><h3>Développement</h3><p>Scripts et petits outils pour automatiser les tâches répétitives.</p><div class="tags"><span>Python</span><span>Bash</span><span>FastAPI</span><span>SQL</span><span>Git</span><span>HTML · CSS · JS</span><span>C++ (bases)</span></div></article>
+<article data-category="cloud"><div class="skill-no">05</div><h3>Cloud & DevOps</h3><p>Conteneurs, gestion de parc cloud, supervision et découverte des environnements AWS / Azure.</p><div class="tags"><span>Docker</span><span>Azure</span><span>Intune</span><span>AWS</span><span>GitLab CI</span><span>Grafana</span></div></article>
+<article data-category="system"><div class="skill-no">06</div><h3>Outils IT</h3><p>Support et gestion d'environnements informatiques au quotidien.</p><div class="tags"><span>GLPI</span><span>Jira</span><span>Zammad</span><span>M365</span><span>Exchange Online</span><span>SharePoint</span></div></article>
+</div>
+</section>
+
+<section id="projets" class="section container reveal" data-index="04">
+<div class="section-head"><span>04</span><div><p class="kicker">PROJETS</p><h2>En entreprise, à l'école et en perso</h2></div></div>
+<div class="project-toolbar"><p><span id="projectCount">7</span> projets / travaux présentés</p><div class="project-filter"><button class="filter active" data-project-filter="all">Tout</button><button class="filter" data-project-filter="cyber">Cyber</button><button class="filter" data-project-filter="infra">Infra</button><button class="filter" data-project-filter="dev">Dev</button></div></div>
+<div class="projects">
+<article class="project featured" data-project-category="cyber" data-project="siem"><div class="project-index">01</div><span class="project-type">BLUE TEAM · SIEM PERSO</span><h3>SIEM Home Lab</h3><p>Lab de détection perso : stack ELK sous Docker Compose, règles d'alerte et scripts Python.</p><div class="tags"><span>ELK</span><span>Docker Compose</span><span>Détection</span><span>Python</span></div><button class="project-open">Explorer le projet <span>↗</span></button></article>
+<article class="project" data-project-category="cyber dev" data-project="toolkit"><div class="project-index">02</div><span class="project-type">PYTHON · AUTOMATISATION</span><h3>Cyber Automation Toolkit</h3><p>Une toolbox Python modulaire pour automatiser des tâches de reconnaissance et d'analyse dans un environnement autorisé.</p><div class="tags"><span>Python</span><span>Port scan</span><span>SSH audit</span><span>Reporting</span></div><button class="project-open">Explorer le projet <span>↗</span></button></article>
+<article class="project" data-project-category="cyber dev" data-project="toolbox"><div class="project-index">03</div><span class="project-type">PROJET DE GROUPE M1 · CHEF DE PROJET</span><h3>Pentest Toolbox</h3><p>Plateforme web qui orchestre Nmap, ZAP, sqlmap, Hydra, Metasploit et OpenVAS, puis génère les rapports.</p><div class="tags"><span>FastAPI</span><span>Celery</span><span>React</span></div><button class="project-open">Explorer le projet <span>↗</span></button></article>
+<article class="project" data-project-category="infra" data-project="intranet"><div class="project-index">04</div><span class="project-type">MICROSOFT 365</span><h3>Migration Intranet</h3><p>Remplacement d'un intranet Joomla par SharePoint Online, avec Teams et Power Automate.</p><div class="tags"><span>SharePoint</span><span>Teams</span><span>M365</span></div><button class="project-open">Explorer le projet <span>↗</span></button></article>
+<article class="project" data-project-category="infra" data-project="mail"><div class="project-index">05</div><span class="project-type">MESSAGERIE</span><h3>BlueMind → Exchange Online</h3><p>Migration de la messagerie interne vers Microsoft 365, avec reconfiguration DNS.</p><div class="tags"><span>Exchange</span><span>DNS</span><span>M365</span></div><button class="project-open">Explorer le projet <span>↗</span></button></article>
+<article class="project" data-project-category="infra" data-project="docker"><div class="project-index">06</div><span class="project-type">ACTIVE DIRECTORY</span><h3>Déploiement Docker via GPO</h3><p>Applications métiers conteneurisées et déployées automatiquement sur le parc Active Directory.</p><div class="tags"><span>Docker</span><span>GPO</span><span>AD</span></div><button class="project-open">Explorer le projet <span>↗</span></button></article>
+<article class="project" data-project-category="infra" data-project="infra"><div class="project-index">07</div><span class="project-type">RÉSEAUX · VIRTUALISATION</span><h3>Infrastructure réseau virtualisée</h3><p>Lab multi-VM réalisé pendant la formation : DHCP, supervision Zabbix et stratégies de groupe.</p><div class="tags"><span>Virtualisation</span><span>DHCP / DNS</span><span>Zabbix</span></div><button class="project-open">Explorer le projet <span>↗</span></button></article>
+</div>
+</section>
+
+<section id="lab" class="section container reveal" data-index="05">
+<div class="section-head"><span>05</span><div><p class="kicker">LAB GITHUB</p><h2>Projets perso sur GitHub</h2></div></div>
+<div class="gh-banner">
+<div><a class="gh-handle" href="https://github.com/bonberoww" target="_blank" rel="noopener">github.com/bonberoww</a><p>Code et write-ups de mes projets perso.</p></div>
+<div class="gh-stats"><span>Langage<em>Python</em></span><span>Domaine<em>Cybersécurité</em></span><span>Statut<em>En construction</em></span></div>
+</div>
+<div class="labs">
+<a class="lab" href="https://github.com/bonberoww/siem-home-lab" target="_blank" rel="noopener"><span class="lab-status">Blue Team</span><h3>SIEM Home Lab</h3><p>Stack ELK (<code>elasticsearch.yml</code>, <code>kibana.yml</code>, <code>logstash.conf</code>) déployée via Docker Compose. Règles d'alerte custom : <code>ssh_bruteforce.yml</code>, <code>suspicious_login.yml</code>. Moteur de détection Python (<code>detect.py</code>), alertes dans Kibana et par webhook. Scénario de brute force SSH testé et documenté.</p><div class="tags"><span>ELK</span><span>MITRE ATT&amp;CK</span><span>Docker Compose</span><span>Python</span></div><span class="lab-link">Code + write-up sur GitHub ↗</span></a>
+<a class="lab" href="https://github.com/bonberoww/cyber-automation-toolkit" target="_blank" rel="noopener"><span class="lab-status wip">Actif</span><h3>Cyber Automation Toolkit</h3><p>Plusieurs modules indépendants : <code>port_scanner.py</code>, <code>dns_enum.py</code>, <code>ssh_audit.py</code>, <code>log_monitor.py</code>. Génération automatique de rapports horodatés par cible. Utilisé dans des environnements de test et des contextes autorisés.</p><div class="tags"><span>Python</span><span>Port scanning</span><span>DNS enum</span><span>SSH audit</span><span>Tests</span></div><span class="lab-link">Code + write-up sur GitHub ↗</span></a>
+<div class="lab"><span class="lab-status plan">Prévu</span><h3>AD Attack & Detection Lab</h3><p>Lab isolé pour travailler sur Active Directory, les attaques courantes et leur détection côté Windows.</p><div class="tags"><span>Windows Server</span><span>Kali</span><span>Logs</span><span>Détection</span></div><span class="lab-link muted">Pas encore commencé</span></div>
+<div class="lab"><span class="lab-status plan">Prévu</span><h3>Honeypot & IDS Lab</h3><p>Lab réseau isolé avec un honeypot Cowrie et Suricata pour observer et analyser du trafic suspect.</p><div class="tags"><span>Cowrie</span><span>Suricata</span><span>IDS</span><span>Honeypot</span></div><span class="lab-link muted">Pas encore commencé</span></div>
+</div>
+</section>
+
+<section id="certifications" class="section container reveal" data-index="06">
+<div class="section-head"><span>06</span><div><p class="kicker">CERTIFICATIONS</p><h2>Certifications obtenues</h2></div></div>
+<div class="cert-list"><article><time>2025</time><div><h3>Cisco Networking Academy</h3><p>Switching, Routing & Wireless Essentials</p></div><span>↗</span></article><article><time>2025</time><div><h3>TryHackMe</h3><p>Jr Penetration Tester</p></div><span>↗</span></article><article><time>2025</time><div><h3>TryHackMe</h3><p>Introduction to Cybersecurity</p></div><span>↗</span></article></div>
+</section>
+
+<section id="profil" class="section container reveal" data-index="07">
+<div class="section-head"><span>07</span><div><p class="kicker">PROFIL</p><h2>Langues et loisirs</h2></div></div>
+<div class="profile">
+<div>
+<div class="profile-block"><div class="profile-label">LANGUES</div><div class="langs"><div><strong>FR</strong><span>Natif</span></div><div><strong>IT</strong><span>Bilingue</span></div><div><strong>ES</strong><span>C1</span></div><div><strong>EN</strong><span>B2</span></div></div></div>
+</div>
+<div>
+<div class="profile-block"><div class="profile-label">EN DEHORS DE L'IT</div><div class="tags"><span>Gym</span><span>Surf</span><span>Kung-Fu</span><span>BJJ</span><span>Voyages</span><span>Gaming</span></div></div>
+</div>
+</div>
+</section>
+
+<section id="contact" class="contact container reveal" data-index="08">
+<p class="kicker">08 · CONTACT</p><h2>Contact</h2><p>Pour une offre de CDI ou de CDD, ou une question sur un projet.</p>
+<div class="contact-lines">
+<a href="mailto:alessandro357753@gmail.com"><span>Email</span>alessandro357753@gmail.com</a>
+<div><span>Lieu</span>France</div>
+</div>
+<div class="actions"><a class="button primary" href="mailto:alessandro357753@gmail.com">Envoyer un message →</a><a class="button" href="assets/Alessandro_Peys_CV.pdf" target="_blank" rel="noopener">Mon CV ↓</a><a class="button" href="https://github.com/bonberoww" target="_blank" rel="noopener">GitHub ↗</a></div>
+</section>
+</main>
+<footer class="footer container"><span>Alessandro Peys · 2026</span><span>Portfolio personnel</span></footer>
+
+<div class="drawer-backdrop" id="drawerBackdrop"></div>
+<aside class="project-drawer" id="projectDrawer" aria-hidden="true">
+<button class="drawer-close" id="drawerClose" aria-label="Fermer">Fermer ×</button>
+<div class="drawer-number" id="drawerNumber">01</div><p class="kicker" id="drawerType">SIEM · HOME LAB</p><h2 id="drawerTitle">SIEM Home Lab</h2><p id="drawerText">Environnement ELK sous Docker pour centraliser et analyser des logs dans un lab personnel.</p><div class="tags" id="drawerTags"><span>ELK</span><span>Docker</span><span>Linux</span></div><a class="button primary" id="drawerLink" href="projects/siem-home-lab.html">Voir la fiche projet ↗</a>
+</aside>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
